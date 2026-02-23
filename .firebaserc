@@ -1,0 +1,12 @@
+{
+  "projects": {
+    "default": "numan-portfolio-f4ba5"
+  },
+  "targets": {
+    "numan-portfolio-f4ba5": {
+      "hosting": {
+        "numan-shakir-dev": ["numan-shakir-dev"]
+      }
+    }
+  }
+}
