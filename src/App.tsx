@@ -4,19 +4,19 @@
  */
 
 import { motion, AnimatePresence } from "motion/react";
-import { 
-  Github, 
-  Linkedin, 
-  Mail, 
-  Phone, 
-  MapPin, 
-  ExternalLink, 
-  ChevronRight, 
-  Code2, 
-  Cpu, 
-  Globe, 
-  Smartphone, 
-  Workflow, 
+import {
+  Github,
+  Linkedin,
+  Mail,
+  Phone,
+  MapPin,
+  ExternalLink,
+  ChevronRight,
+  Code2,
+  Cpu,
+  Globe,
+  Smartphone,
+  Workflow,
   Database,
   Terminal,
   Layers,
@@ -49,20 +49,38 @@ const PROJECTS = [
     title: "Klick App",
     description: "Real-time social networking app enabling users to connect and meet instantly based on proximity.",
     link: "https://apps.apple.com/us/app/klick-app/id6444500663",
-    tags: ["Flutter", "Social", "Real-time"]
+    tags: ["Mobile", "IOS", "Android", "Social", "Real-time"]
   },
   {
     title: "Smart HCM",
     description: "Enterprise HR management with biometric attendance, face recognition (TensorFlow), and location modules.",
     link: "https://apps.apple.com/pk/app/smarthcm/id1188304725",
-    tags: ["Flutter", "TensorFlow", "HR Tech"]
+    tags: ["Mobile", "IOS", "Android", "TensorFlow", "HR Tech"]
   },
   {
     title: "TRADERVERSE",
     description: "Social trading and education platform supporting stocks, crypto, ETFs, and digital assets.",
     link: "https://apps.apple.com/us/app/traderverse/id6502639753",
-    tags: ["Flutter", "Fintech", "Crypto"]
-  }
+    tags: ["Mobile", "IOS", "Android", "Fintech", "Crypto"]
+  },
+  {
+    title: "Arabii: Learning with AI",
+    description: "Arabii is an AI-powered Arabic learning platform where tutors provide authentic content, and AI evaluates your English speaking skills.",
+    link: "https://play.google.com/store/apps/details?id=com.arabiilearner.app&pcampaignid=web_share",
+    tags: ["Mobile", "IOS", "Android", "AI", "Arabic"]
+  },
+  {
+    title: "Star Bazaar",
+    description: "StarBazaar is an online platform with the mission to have a centralised and accessible place where fans can connect with their favourite Stars for personalised video shoutouts for any occasion.",
+    link: "https://play.google.com/store/apps/details?id=com.app.starbazaar&hl=en",
+    tags: ["Mobile", "IOS", "Android", "AI", "Shoutouts", "Social"]
+  },
+  {
+    title: "Trendi: Online fashion shop",
+    description: "Welcome to Trendi. The fast and easy way to sell (or buy) fashion. Got stuff you don’t use, never used, or simply outgrew? Sell it.Take a photo. Publish. Sell. Buy.",
+    link: "https://play.google.com/store/apps/details?id=com.threesouthlab.android.trendi&hl=en",
+    tags: ["Mobile", "IOS", "Android", "E-commerce", "Fashion"]
+  },
 ];
 
 const EXPERIENCE = [
@@ -127,7 +145,7 @@ export default function App() {
       {/* Navigation */}
       <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrolled ? "glass py-4 shadow-xs" : "py-6"}`}>
         <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             className="text-xl font-bold tracking-tighter"
@@ -145,7 +163,7 @@ export default function App() {
             initial={{ opacity: 0, x: 20 }}
             animate={{ opacity: 1, x: 0 }}
           >
-            <a 
+            <a
               href="mailto:numanshakir248@gmail.com"
               className="px-5 py-2 bg-zinc-900 text-white text-sm rounded-full hover:bg-zinc-800 transition-all shadow-lg shadow-zinc-900/20"
             >
@@ -187,16 +205,16 @@ export default function App() {
             </div>
           </motion.div>
 
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ delay: 0.4 }}
             className="relative"
           >
             <div className="aspect-square rounded-3xl bg-zinc-100 overflow-hidden relative group">
-              <img 
-                src="https://picsum.photos/seed/numan/800/800" 
-                alt="Numan Shakir" 
+              <img
+                src="https://picsum.photos/seed/numan/800/800"
+                alt="Numan Shakir"
                 className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
                 referrerPolicy="no-referrer"
               />
@@ -254,7 +272,7 @@ export default function App() {
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-16">
             {Object.entries(SKILLS).map(([category, items], idx) => (
-              <motion.div 
+              <motion.div
                 key={category}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -294,7 +312,7 @@ export default function App() {
           </div>
           <div className="space-y-6">
             {EXPERIENCE.map((exp, idx) => (
-              <motion.div 
+              <motion.div
                 key={idx}
                 initial={{ opacity: 0, x: -20 }}
                 whileInView={{ opacity: 1, x: 0 }}
@@ -336,7 +354,7 @@ export default function App() {
             </div>
             <div className="flex gap-4">
               {["All", "Mobile", "AI", "Backend"].map(tab => (
-                <button 
+                <button
                   key={tab}
                   onClick={() => setActiveTab(tab)}
                   className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${activeTab === tab ? "bg-zinc-900 text-white" : "bg-zinc-100 text-zinc-500 hover:bg-zinc-200"}`}
@@ -349,7 +367,7 @@ export default function App() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {PROJECTS.map((project, idx) => (
-              <motion.div 
+              <motion.div
                 key={project.title}
                 layout
                 initial={{ opacity: 0, scale: 0.9 }}
@@ -358,16 +376,16 @@ export default function App() {
                 className="group bg-white rounded-3xl border border-zinc-100 overflow-hidden hover:border-zinc-300 transition-all flex flex-col"
               >
                 <div className="aspect-video bg-zinc-100 relative overflow-hidden">
-                  <img 
-                    src={`https://picsum.photos/seed/${project.title}/600/400`} 
+                  <img
+                    src={`https://picsum.photos/seed/${project.title}/600/400`}
                     alt={project.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     referrerPolicy="no-referrer"
                   />
                   <div className="absolute top-4 right-4">
-                    <a 
-                      href={project.link} 
-                      target="_blank" 
+                    <a
+                      href={project.link}
+                      target="_blank"
                       className="w-10 h-10 rounded-full bg-white/90 backdrop-blur-sm flex items-center justify-center text-zinc-900 shadow-lg hover:bg-white transition-colors"
                     >
                       <ExternalLink size={18} />
@@ -465,7 +483,7 @@ export default function App() {
           <h2 className="text-sm font-mono text-zinc-400 uppercase tracking-[0.2em] mb-4">06 / Contact</h2>
           <h3 className="text-6xl font-bold tracking-tight mb-12">Get in touch.</h3>
           <div className="grid md:grid-cols-2 gap-6">
-            <a 
+            <a
               href="mailto:numanshakir248@gmail.com"
               className="p-8 rounded-3xl border border-zinc-100 hover:border-zinc-900 transition-all group text-left"
             >
@@ -475,7 +493,7 @@ export default function App() {
               <div className="text-sm text-zinc-400 font-bold uppercase tracking-widest mb-1">Email Me</div>
               <div className="text-xl font-bold">numanshakir248@gmail.com</div>
             </a>
-            <a 
+            <a
               href="https://linkedin.com/in/numan-shakir/"
               target="_blank"
               className="p-8 rounded-3xl border border-zinc-100 hover:border-zinc-900 transition-all group text-left"
